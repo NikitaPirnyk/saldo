@@ -38,7 +38,6 @@ npm run test:e2e   # сценарий E2E
 app/              React-приложение
   src/            api, components, context, data, lib, pages, styles
   mock-api/       опциональный REST-сервер для разработки
-design/           макеты, UI-кит, токены и экспорт в Figma
 docs/             учебные задания и комплект документов
 ```
 
