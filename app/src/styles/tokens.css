@@ -1,0 +1,45 @@
+@font-face {
+  font-family: 'Inter';
+  src: url('../assets/InterVariable.woff2') format('woff2-variations');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #F4F6FB;
+  --surface: #FFFFFF;
+  --ink: #111C33;
+  --ink-2: #4D5B76;
+  --ink-3: #637087;
+  --border: #E3E8F1;
+  --border-strong: #C9D3E4;
+  --accent: #2456E6;
+  --accent-deep: #1B3FBF;
+  --accent-soft: #EAF0FF;
+  --accent-border: #C7D6FF;
+  --cyan: #0B8FA8;
+  --cyan-soft: #E6F7FD;
+  --cyan-ink: #08758D;
+  --positive: #0F7A55;
+  --positive-soft: #E5F5EE;
+  --danger: #BE3340;
+  --danger-soft: #FDECEE;
+  --danger-border: #F4C9CE;
+  --warning: #9C5A12;
+  --warning-soft: #FFF1DC;
+  --shadow-card: 0 2px 10px rgba(18, 38, 84, 0.035);
+  --shadow-nav: 0 10px 30px rgba(18, 38, 84, 0.10);
+  --shadow-accent: 0 10px 22px rgba(36, 86, 230, 0.25);
+  --shadow-small: 0 2px 8px rgba(18, 38, 84, 0.06);
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+  --radius-full: 999px;
+}
+
+@media (min-width: 1800px) {
+  html { font-size: 19.2px; }
+}
